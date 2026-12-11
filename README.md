@@ -25,6 +25,7 @@ No Fabric API needed. No config, just drop it into your `mods` folder.
 
 - The mod only does something while you are spectating a player inside a Flashback replay. Normal gameplay is not affected.
 - If Flashback ever changes its API, the mod simply switches itself off instead of crashing.
+- Hands still missing? Check that you didn't press **F6** in Flashback. It hides the whole player body, and with it the hands. Press F6 again to bring them back.
 - If you use [Flashback Essentials](https://www.curseforge.com/minecraft/mc-mods/flashback-essentials) on a version that already includes this fix, you don't need this mod.
 
 ## Credits
