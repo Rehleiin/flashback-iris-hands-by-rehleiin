@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "flashback_iris_hands",
+	"version": "${version}",
+	"name": "Flashback Iris Hands",
+	"description": "Shows your first-person hands and held items while spectating a player in Flashback replays with Iris shaders enabled.",
+	"authors": [
+		"Rehleiin"
+	],
+	"contact": {
+		"homepage": "https://github.com/Rehleiin/flashback-iris-hands-by-rehleiin",
+		"sources": "https://github.com/Rehleiin/flashback-iris-hands-by-rehleiin",
+		"issues": "https://github.com/Rehleiin/flashback-iris-hands-by-rehleiin/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/flashback-iris-hands/icon.png",
+	"environment": "client",
+	"mixins": [
+		"flashback-iris-hands.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"flashback": ">=0.50.0",
+		"iris": "*"
+	}
+}

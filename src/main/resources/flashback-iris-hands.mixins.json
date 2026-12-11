@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "de.rehleiin.flashbackirishands.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"IrisHandRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}
